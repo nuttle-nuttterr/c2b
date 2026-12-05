@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2026-12-05T07:14:18Z",
+  "run_at_utc": "2026-12-05T20:15:01Z",
   "sources": {
     "local:tamilvmtv": {
       "url": "https://raw.githubusercontent.com/Vmfm/tamilvmtv/main/live/channels.m3u",
@@ -15,8 +15,8 @@
     },
     "main:ashokadigital": {
       "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/ashokadigital.m3u",
-      "raw_channels": 232,
-      "tamil_channels": 148
+      "raw_channels": 230,
+      "tamil_channels": 146
     },
     "main:dishd2h": {
       "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/dishd2h.m3u",
@@ -55,8 +55,8 @@
     },
     "main:nellaiiptv": {
       "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/nellaiiptv.m3u",
-      "raw_channels": 487,
-      "tamil_channels": 28
+      "raw_channels": 0,
+      "tamil_channels": 0
     },
     "main:pishow": {
       "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/pishow.m3u",
@@ -71,11 +71,11 @@
   },
   "totals": {
     "local_raw": 2217,
-    "main_raw_tamil": 330,
+    "main_raw_tamil": 300,
     "local_after_dedup": 1467,
-    "main_after_dedup": 293,
-    "main_final": 146,
-    "main_dead": 147,
-    "elapsed_seconds": 52.7
+    "main_after_dedup": 277,
+    "main_final": 137,
+    "main_dead": 140,
+    "elapsed_seconds": 54.8
   }
 }
