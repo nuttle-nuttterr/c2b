@@ -1,9 +1,9 @@
 {
-  "run_at_utc": "2026-12-13T04:12:57Z",
+  "run_at_utc": "2026-12-13T21:13:57Z",
   "sources": {
     "local:tamilvmtv": {
       "url": "https://raw.githubusercontent.com/Vmfm/tamilvmtv/main/live/channels.m3u",
-      "raw_channels": 759
+      "raw_channels": 760
     },
     "local:tamil-local": {
       "url": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/main/channels.m3u",
@@ -70,12 +70,12 @@
     }
   },
   "totals": {
-    "local_raw": 2217,
+    "local_raw": 2218,
     "main_raw_tamil": 344,
     "local_after_dedup": 1467,
     "main_after_dedup": 297,
-    "main_final": 149,
-    "main_dead": 148,
-    "elapsed_seconds": 52.8
+    "main_final": 136,
+    "main_dead": 161,
+    "elapsed_seconds": 56.2
   }
 }
