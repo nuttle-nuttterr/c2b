@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2026-12-25T22:40:54Z",
+  "run_at_utc": "2026-12-26T05:30:02Z",
   "sources": {
     "local:tamilvmtv": {
       "url": "https://raw.githubusercontent.com/Vmfm/tamilvmtv/main/live/channels.m3u",
@@ -35,7 +35,7 @@
     },
     "main:jayamott": {
       "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/jayamott.m3u",
-      "raw_channels": 63,
+      "raw_channels": 64,
       "tamil_channels": 33
     },
     "main:joshuaott": {
@@ -74,8 +74,8 @@
     "main_raw_tamil": 311,
     "local_after_dedup": 1474,
     "main_after_dedup": 282,
-    "main_final": 139,
-    "main_dead": 143,
-    "elapsed_seconds": 53.4
+    "main_final": 146,
+    "main_dead": 136,
+    "elapsed_seconds": 54.3
   }
 }
