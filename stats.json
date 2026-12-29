@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2026-12-29T14:50:40Z",
+  "run_at_utc": "2026-12-29T23:21:44Z",
   "sources": {
     "local:tamilvmtv": {
       "url": "https://raw.githubusercontent.com/Vmfm/tamilvmtv/main/live/channels.m3u",
@@ -55,7 +55,7 @@
     },
     "main:nellaiiptv": {
       "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/nellaiiptv.m3u",
-      "raw_channels": 65,
+      "raw_channels": 66,
       "tamil_channels": 6
     },
     "main:pishow": {
@@ -74,8 +74,8 @@
     "main_raw_tamil": 312,
     "local_after_dedup": 1474,
     "main_after_dedup": 283,
-    "main_final": 147,
-    "main_dead": 136,
-    "elapsed_seconds": 56.7
+    "main_final": 138,
+    "main_dead": 145,
+    "elapsed_seconds": 52.6
   }
 }
