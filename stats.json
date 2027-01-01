@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2027-01-01T06:19:55Z",
+  "run_at_utc": "2027-01-01T19:41:21Z",
   "sources": {
     "local:tamilvmtv": {
       "url": "https://raw.githubusercontent.com/Vmfm/tamilvmtv/main/live/channels.m3u",
@@ -74,8 +74,8 @@
     "main_raw_tamil": 313,
     "local_after_dedup": 1474,
     "main_after_dedup": 284,
-    "main_final": 148,
-    "main_dead": 136,
-    "elapsed_seconds": 52.7
+    "main_final": 145,
+    "main_dead": 139,
+    "elapsed_seconds": 53.4
   }
 }
